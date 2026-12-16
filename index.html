@@ -1,42 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MH-APO Free Domains — free name.mh-apo.com</title>
+<title>MH-APO — Free Domain Name | ফ্রি ডোমেইন নাম</title>
+<meta name="description" content="Get a free subdomain like yourname.mh-apo.com. ফ্রি নাম নিন yourname.mh-apo.com">
 <style>
-body{font-family:system-ui,sans-serif;background:#0b1e3a;color:#fff;margin:0;padding:24px;line-height:1.6}
-.card{max-width:640px;margin:auto;background:#12294d;border-radius:16px;padding:24px}
-h1{margin-top:0} code{background:#0b1e3a;padding:2px 6px;border-radius:6px}
-pre{background:#0b1e3a;padding:12px;border-radius:10px;overflow:auto}
-a{color:#7db4ff} .btn{display:inline-block;background:#2f7bff;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+*{box-sizing:border-box}body{font-family:system-ui,'Noto Sans Bengali',sans-serif;margin:0;background:linear-gradient(160deg,#06142b,#0b2a5b 55%,#0e4d92);color:#fff;line-height:1.65}
+.wrap{max-width:860px;margin:auto;padding:28px 18px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:800}.logo span{color:#7db4ff}
+.lang button{background:#ffffff22;color:#fff;border:1px solid #ffffff44;padding:7px 16px;border-radius:20px;cursor:pointer;font-weight:700}
+.lang button.on{background:#fff;color:#0b2a5b}
+.hero{text-align:center;padding:44px 0 10px}
+.hero h1{font-size:clamp(30px,6vw,52px);margin:0 0 8px;line-height:1.2}
+.hero p{opacity:.9;font-size:18px}
+.name{color:#ffd166;font-weight:800}
+.search{display:flex;gap:8px;max-width:560px;margin:26px auto 6px}
+.search input{flex:1;padding:14px 16px;border-radius:12px;border:none;font-size:17px;min-width:0}
+.search button{background:#ffd166;color:#3a2a00;border:none;padding:14px 22px;border-radius:12px;font-weight:800;cursor:pointer;font-size:16px}
+#result{text-align:center;min-height:28px;font-weight:700}
+.card{background:#ffffff14;border:1px solid #ffffff2a;border-radius:18px;padding:22px;margin:18px 0;backdrop-filter:blur(6px)}
+.card h2{margin-top:0}
+ol li{margin:8px 0}code{background:#00000055;padding:2px 7px;border-radius:6px}
+pre{background:#04101f;padding:14px;border-radius:12px;overflow:auto}
+.btn{display:inline-block;background:#2f7bff;color:#fff;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid .card{margin:0;text-align:center}
+.big{font-size:34px}
+footer{text-align:center;opacity:.85;margin-top:34px}
+a{color:#9ecbff}
+[lang-en]{display:none}body.en [lang-en]{display:revert}body.en [lang-bn]{display:none}
 </style>
 </head>
 <body>
+<div class="wrap">
+<div class="top">
+<div class="logo">☁ MH-<span>APO</span></div>
+<div class="lang"><button id="bnBtn" class="on" onclick="setLang('bn')">বাংলা</button> <button id="enBtn" onclick="setLang('en')">English</button></div>
+</div>
+
+<div class="hero">
+<h1><span lang-bn>ফ্রি ডোমেইন নাম নিন</span><span lang-en>Get a Free Domain Name</span></h1>
+<p><span lang-bn>তোমার website-এর জন্য সুন্দর নাম:</span><span lang-en>A beautiful name for your website:</span> <span class="name">yourname.mh-apo.com</span></p>
+<p><span lang-bn>সম্পূর্ণ ফ্রি, card লাগবে না।</span><span lang-en>Completely free, no card needed.</span></p>
+<div class="search">
+<input id="q" placeholder="yourname" autocomplete="off">
+<button onclick="check()"><span lang-bn>খুঁজো</span><span lang-en>Search</span></button>
+</div>
+<div id="result"></div>
+</div>
+
+<div class="grid">
+<div class="card"><div class="big">🎁</div><b><span lang-bn>সম্পূর্ণ ফ্রি</span><span lang-en>Totally Free</span></b><br><span lang-bn>কোনো টাকা, কোনো card নয়</span><span lang-en>No money, no card</span></div>
+<div class="card"><div class="big">⚡</div><b><span lang-bn>নিজে নিজে চালু</span><span lang-en>Automatic Setup</span></b><br><span lang-bn>অনুমোদন হলেই DNS চালু</span><span lang-en>DNS goes live after approval</span></div>
+<div class="card"><div class="big">🌐</div><b><span lang-bn>যেকোনো hosting</span><span lang-en>Any Hosting</span></b><br>GitHub, Vercel, Netlify, Cloudflare</div>
+</div>
+
 <div class="card">
-<h1>☁ MH-APO Free Domains</h1>
-<p>Get a free name like <b>yourname.mh-apo.com</b> for your website. Free forever, no card.</p>
-<h2>How to get your free name</h2>
+<h2><span lang-bn>কিভাবে নিতে হবে</span><span lang-en>How to Get Your Name</span></h2>
 <ol>
-<li>Open the GitHub repo below and fork it.</li>
-<li>Create a file <code>domains/yourname.json</code>:</li>
+<li><span lang-bn>উপরে তোমার পছন্দের নাম লিখে খুঁজো, খালি আছে কিনা দেখো।</span><span lang-en>Search your favourite name above to see if it is free.</span></li>
+<li><span lang-bn>নিচের button-এ গিয়ে GitHub repo-টা fork করো।</span><span lang-en>Open the GitHub repo below and fork it.</span></li>
+<li><span lang-bn><code>domains/</code> folder-এ তোমার নামে একটা file বানাও, যেমন <code>domains/karim.json</code></span><span lang-en>Create a file in the <code>domains/</code> folder, like <code>domains/karim.json</code></span></li>
 </ol>
 <pre>{
   "owner": { "username": "your-github-username" },
   "records": { "CNAME": "yourname.github.io" }
 }</pre>
-<ol start="3">
-<li>Open a pull request.</li>
-<li>After approval, your name goes live automatically.</li>
+<ol start="4">
+<li><span lang-bn>Pull request পাঠাও।</span><span lang-en>Open a pull request.</span></li>
+<li><span lang-bn>আমরা অনুমোদন দিলেই তোমার নাম চালু হয়ে যাবে, যেমন <b>karim.mh-apo.com</b></span><span lang-en>After approval your name goes live, like <b>karim.mh-apo.com</b></span></li>
 </ol>
-<p><a class="btn" href="https://github.com/meghlabs/mh-apo-domains">Get your free name on GitHub</a></p>
-<h2>Rules</h2>
-<ul>
-<li>One name per person.</li>
-<li>No spam, phishing, or illegal sites.</li>
-<li>Names can be removed if misused.</li>
-</ul>
-<p>Powered by <a href="https://github.com/meghlabs">MeghLabs</a></p>
+<p><a class="btn" href="https://github.com/meghlabs/mh-apo-domains"><span lang-bn>এখনই ফ্রি নাম নাও</span><span lang-en>Get Your Free Name Now</span></a></p>
 </div>
+
+<div class="card">
+<h2><span lang-bn>উদাহরণ</span><span lang-en>Example</span></h2>
+<p><span lang-bn>করিমের website ছিল karim.github.io। সে আমাদের কাছ থেকে নাম নিলো <b>karim.mh-apo.com</b>। এখন মানুষ এই নাম লিখলেই তার website খোলে। পরে hosting বদলালেও নাম একই থাকে।</span><span lang-en>Karim's website was karim.github.io. He took the name <b>karim.mh-apo.com</b> from us. Now people open his website with this name. Even if he changes hosting later, the name stays the same.</span></p>
+</div>
+
+<div class="card">
+<h2><span lang-bn>নিয়ম</span><span lang-en>Rules</span></h2>
+<ul>
+<li><span lang-bn>একজন একটা নাম পাবে।</span><span lang-en>One name per person.</span></li>
+<li><span lang-bn>Spam, ভুয়া বা খারাপ website-এর জন্য নাম দেওয়া হবে না।</span><span lang-en>No names for spam, phishing, or illegal sites.</span></li>
+<li><span lang-bn>খারাপ কাজে ব্যবহার করলে নাম বন্ধ করে দেওয়া হবে।</span><span lang-en>Names can be removed if misused.</span></li>
+<li><span lang-bn>Mail-এর জন্যও নাম ব্যবহার করা যাবে (MX record)।</span><span lang-en>You can also use your name for email (MX record).</span></li>
+</ul>
+</div>
+
+<footer>Powered by <a href="https://github.com/meghlabs">MeghLabs</a> · <a href="https://t.me/day_method">DAY METHOD</a></footer>
+</div>
+<script>
+function setLang(l){document.body.classList.toggle('en',l==='en');document.getElementById('bnBtn').classList.toggle('on',l==='bn');document.getElementById('enBtn').classList.toggle('on',l==='en');}
+async function check(){
+  const en=document.body.classList.contains('en');
+  const v=document.getElementById('q').value.trim().toLowerCase();
+  const r=document.getElementById('result');
+  if(!/^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$/.test(v)){r.textContent=en?'Write a name with English letters and numbers only.':'ইংরেজি অক্ষর আর সংখ্যা দিয়ে নাম লেখো।';return;}
+  r.textContent=en?'Checking...':'দেখছি...';
+  try{
+    const res=await fetch('https://dns.google/resolve?name='+v+'.mh-apo.com&type=A');
+    const j=await res.json();
+    if(j.Answer&&j.Answer.length){r.textContent='❌ '+v+'.mh-apo.com '+(en?'is already taken. Try another name.':'নেওয়া হয়ে গেছে। অন্য নাম দেখো।');}
+    else{r.innerHTML='✅ '+v+'.mh-apo.com '+(en?'looks free! ':'খালি আছে মনে হচ্ছে! ')+'<a href="https://github.com/meghlabs/mh-apo-domains">'+(en?'Apply now':'এখনই আবেদন করো')+'</a>';}
+  }catch(e){r.textContent=en?'Could not check. Try again.':'দেখা যাচ্ছে না, আবার চেষ্টা করো।';}
+}
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')check();});
+</script>
 </body>
 </html>
