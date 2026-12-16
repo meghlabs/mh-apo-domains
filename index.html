@@ -29,6 +29,14 @@ pre{background:#04101f;padding:14px;border-radius:12px;overflow:auto}
 .grid .card{margin:0;text-align:center}
 .big{font-size:34px}
 footer{text-align:center;opacity:.85;margin-top:34px}
+.cloud{font-size:64px;animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.pill{display:inline-block;background:#ffd166;color:#3a2a00;font-weight:800;padding:4px 14px;border-radius:20px;font-size:14px}
+details{background:#00000033;border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+.taken{display:flex;gap:8px;flex-wrap:wrap}.taken span{background:#00000055;padding:5px 12px;border-radius:16px}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;text-align:center}
+.rec div{background:#00000033;border-radius:12px;padding:14px}.rec b{color:#ffd166;font-size:20px}
 a{color:#9ecbff}
 [lang-en]{display:none}body.en [lang-en]{display:revert}body.en [lang-bn]{display:none}
 </style>
@@ -40,7 +48,7 @@ a{color:#9ecbff}
 <div class="lang"><button id="bnBtn" class="on" onclick="setLang('bn')">বাংলা</button> <button id="enBtn" onclick="setLang('en')">English</button></div>
 </div>
 
-<div class="hero">
+<div class="hero"><div class="cloud">☁️</div><div class="pill">FREE FOREVER · ফ্রি চিরদিন</div>
 <h1><span lang-bn>ফ্রি ডোমেইন নাম নিন</span><span lang-en>Get a Free Domain Name</span></h1>
 <p><span lang-bn>তোমার website-এর জন্য সুন্দর নাম:</span><span lang-en>A beautiful name for your website:</span> <span class="name">yourname.mh-apo.com</span></p>
 <p><span lang-bn>সম্পূর্ণ ফ্রি, card লাগবে না।</span><span lang-en>Completely free, no card needed.</span></p>
@@ -90,6 +98,36 @@ a{color:#9ecbff}
 </ul>
 </div>
 
+
+<div class="card">
+<h2><span lang-bn>কোন কোন record দেওয়া যাবে</span><span lang-en>DNS Records You Can Use</span></h2>
+<div class="rec">
+<div><b>CNAME</b><br><span lang-bn>website-এর জন্য</span><span lang-en>for websites</span></div>
+<div><b>A</b><br><span lang-bn>server-এর জন্য</span><span lang-en>for servers</span></div>
+<div><b>MX</b><br><span lang-bn>mail-এর জন্য</span><span lang-en>for email</span></div>
+<div><b>TXT</b><br><span lang-bn>যাচাইয়ের জন্য</span><span lang-en>for verification</span></div>
+</div>
+</div>
+
+<div class="card">
+<h2><span lang-bn>নেওয়া হয়ে গেছে এমন নাম</span><span lang-en>Names Already Taken</span></h2>
+<div class="taken"><span>meghlabs.mh-apo.com</span><span>www.mh-apo.com</span></div>
+<p><span lang-bn>বাকি সব নাম খালি, তোমারটা নিয়ে নাও।</span><span lang-en>All other names are free. Take yours.</span></p>
+</div>
+
+<div class="card">
+<h2><span lang-bn>সাধারণ প্রশ্ন</span><span lang-en>Common Questions</span></h2>
+<details><summary><span lang-bn>সত্যিই ফ্রি? পরে টাকা লাগবে?</span><span lang-en>Is it really free? Will it cost later?</span></summary>
+<p><span lang-bn>হ্যাঁ, সম্পূর্ণ ফ্রি। Card লাগবে না, পরে টাকাও লাগবে না।</span><span lang-en>Yes, completely free. No card, no later cost.</span></p></details>
+<details><summary><span lang-bn>নাম পেতে কতক্ষণ লাগবে?</span><span lang-en>How long does it take?</span></summary>
+<p><span lang-bn>আবেদন অনুমোদন হলেই নাম চালু হয়ে যাবে, সাধারণত একদিনের মধ্যে।</span><span lang-en>Your name goes live after approval, usually within a day.</span></p></details>
+<details><summary><span lang-bn>GitHub না থাকলে?</span><span lang-en>What if I have no GitHub?</span></summary>
+<p><span lang-bn>আগে ফ্রিতে GitHub account খুলতে হবে, তারপর আবেদন করা যাবে।</span><span lang-en>Open a free GitHub account first, then apply.</span></p></details>
+<details><summary><span lang-bn>Hosting কোথায় রাখবো?</span><span lang-en>Where do I host my website?</span></summary>
+<p><span lang-bn>GitHub Pages, Vercel, Netlify, Cloudflare Pages — যেকোনো ফ্রি hosting-এ রাখা যাবে। আমরা শুধু নামটা দেবো।</span><span lang-en>GitHub Pages, Vercel, Netlify, Cloudflare Pages — any free hosting. We only give the name.</span></p></details>
+<details><summary><span lang-bn>Mail ব্যবহার করা যাবে?</span><span lang-en>Can I use it for email?</span></summary>
+<p><span lang-bn>হ্যাঁ, MX record দিয়ে mail চালানো যাবে, যেমন hello@karim.mh-apo.com</span><span lang-en>Yes, with an MX record, like hello@karim.mh-apo.com</span></p></details>
+</div>
 <footer>Powered by <a href="https://github.com/meghlabs">MeghLabs</a> · <a href="https://t.me/day_method">DAY METHOD</a></footer>
 </div>
 <script>
