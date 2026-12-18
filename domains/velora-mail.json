@@ -1,0 +1,1 @@
+{"description":"Personal email domain using Forward Email for mail forwarding.","owner":{"username":"tom2126-512515125fa","email":"mh-apo@mltt.loc.cc"},"records":{"MX":["mx1.forwardemail.net","mx2.forwardemail.net"],"TXT":["forward-email=1179229492@qq.com","v=spf1 a mx include:spf.forwardemail.net -all"]}}
